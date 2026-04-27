@@ -1,36 +1,88 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Furniture Company Profile Website (Next.js 16)
 
-## Getting Started
+Production-ready single-page company profile website for a furniture manufacturer and wooden packaging solutions supplier.
 
-First, run the development server:
+## Tech Stack
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+- Next.js 16+ (App Router)
+- React 19
+- TypeScript
+- Tailwind CSS v4
+- Framer Motion
+- Lucide React
+- `next/font/google` (Playfair Display + Inter)
+
+## Project Structure
+
+```text
+/app
+  layout.tsx
+  page.tsx
+/components
+  Navbar.tsx
+  Hero.tsx
+  About.tsx
+  Products.tsx
+  Manufacturing.tsx
+  Clients.tsx
+  Sustainability.tsx
+  Contact.tsx
+  Footer.tsx
+  Primitives.tsx
+/lib
+  data.ts
+/types
+  company-profile.ts
+/public
+  /data
+    data.json
+README.md
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Setup
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+npm install
+npm run dev
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Build and lint checks:
 
-## Learn More
+```bash
+npm run lint
+npm run build
+```
 
-To learn more about Next.js, take a look at the following resources:
+## Content Source
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+All page content is served from:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- `public/data/data.json`
 
-## Deploy on Vercel
+You can add/remove list items, modify stats, or update labels without changing component code.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Placeholder Replacement Checklist (Before Publishing)
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Replace all highlighted values in `public/data/data.json`:
+
+- `[Your Company Name]`
+- `[Year]` (founded year)
+- `[City, State/Country]`
+- `[Private Limited / Partnership / Proprietorship]`
+- `[Your Website URL]`
+- `[Full Address]`
+- `[Contact Number]`
+- `[Email Address]`
+- `[Factory size, location, technology]`
+- `[ISO / Quality Certifications]`
+- `[Revenue Figure]`
+- `[Client Name 1]`
+- `[Client Name 2]`
+- `[Client Name 3]`
+- Milestones:
+  - `[Year]`
+  - `[Achievement/Certification/Notable Project]`
+
+## Form Integration Note
+
+The contact form includes frontend validation and success messaging. It is ready to be connected to your backend/API endpoint.

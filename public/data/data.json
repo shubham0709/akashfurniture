@@ -1,0 +1,270 @@
+{
+  "seo": {
+    "title": "[Your Company Name] | Furniture Manufacturer & Wooden Packaging Solutions",
+    "description": "Official profile website for [Your Company Name], a trusted furniture manufacturer and wooden packaging solutions supplier serving domestic and international markets.",
+    "ogImage": "https://images.unsplash.com/photo-1616627452069-8801321a8fbc?auto=format&fit=crop&w=1600&q=80"
+  },
+  "productImages": [
+    "https://drive.google.com/uc?export=view&id=1_CrZDb76xbngYB9YH_a_2itNXfQJv92-",
+    "https://drive.google.com/uc?export=view&id=1Zs8hvxrnoraq4CLMwVDCnDNSuxCC86L4",
+    "https://drive.google.com/uc?export=view&id=15D57FvgW2Q_gdct3eQ3HyqlxJycuvsrg",
+    "https://drive.google.com/uc?export=view&id=1qa5pxNUpQX8CuYWxgvaXOUF7zZk6i48M",
+    "https://cpimg.tistatic.com/09019751/b/4/Solid-Wooden-Pallet-Box.jpg",
+    "https://drive.google.com/uc?export=view&id=1JdXHoMbgPlwXeTg3LnaCyixYs-JQgXii",
+    "https://drive.google.com/uc?export=view&id=1tCLGjkKTyGPlNUyvz-V1SYyyxs1Ol0ud",
+    "https://image.made-in-china.com/202f0j00aAIVWHUEJKzM/Wood-Packaging-Boxes-Crates-for-Storage-or-Exhibition-with-Hinges.webp",
+    "https://drive.google.com/uc?export=view&id=1mpp4PDSOfEw5NsKUmnrWoc_zuqv-Hrb_",
+    "https://drive.google.com/uc?export=view&id=1mV59XiEh8LlCH1pYG8vyr1ioUCpWP9eb",
+    "https://5.imimg.com/data5/XC/GK/MY-1088941/wooden-box-500x500.jpg",
+    "https://drive.google.com/uc?export=view&id=1Zs8hvxrnoraq4CLMwVDCnDNSuxCC86L4",
+    "https://drive.google.com/uc?export=view&id=1O4WOW8HFx0yyetC2uAG4obdlVKeoNF51",
+    "https://drive.google.com/uc?export=view&id=1TR9Zn6iXfdm2MNdQeRe69MM_fo-oXx6Q",
+    "https://palletfurniture.in/cdn/shop/files/WhatsAppImage2024-06-20at17.55.23_9cf82b93-f456-4a9b-9f7e-d0d53f6bb195.jpg?v=1718889847",
+    "https://drive.google.com/uc?export=view&id=1h_T5FmSxckhSQXUXdhUA_oWxFbZqUH0u",
+    "https://www.jaypackaging.co.in/assets/img/project/pro5a1.jpg",
+    "https://drive.google.com/uc?export=view&id=169Rfrrbh2Y9qWNe9rOC5xEbBTSzgrpry",
+    "https://drive.google.com/uc?export=view&id=1Q0q5gCebO0V76uKvsLGHM9L3VRoD3p5S",
+    "https://bmr-pallets.com/wp-content/uploads/Understanding-the-Advantage-of-Plywood-Pallet.jpeg",
+    "https://drive.google.com/uc?export=view&id=15D57FvgW2Q_gdct3eQ3HyqlxJycuvsrg",
+    "https://drive.google.com/uc?export=view&id=1KCAQSOD3P9Xe6XNkVaTO3fdg242UJ8ub"
+  ],
+  "company": {
+    "name": "Akash Furniture",
+    "tagline": "Crafting Quality. Delivering Trust.",
+    "founded": "2007",
+    "headquarters": "Mhow, Indore",
+    "businessType": "Furniture Manufacturer & Supplier",
+    "legalStructure": "Private Limited",
+    "website": "https://www.akashfurniture.com",
+    "address": "99, Krishnapura risala dharnaka mhow indore",
+    "phone": "+919826560313",
+    "secondaryPhone": "+919826689840",
+    "email": "matholeya@rediffmail.com",
+    "copyrightYear": "2007"
+  },
+  "nav": [
+    { "label": "Home", "href": "#home" },
+    { "label": "About", "href": "#about" },
+    { "label": "Products", "href": "#products" },
+    { "label": "Manufacturing", "href": "#manufacturing" },
+    { "label": "Clients", "href": "#clients" },
+    { "label": "Sustainability", "href": "#sustainability" },
+    { "label": "Contact", "href": "#contact" }
+  ],
+  "hero": {
+    "headline": "Akash Furniture",
+    "subheadline": "Crafting Quality. Delivering Trust.",
+    "description": "Delivering premium furniture and export-grade wooden packaging solutions with precision engineering, reliable turnaround, and quality-focused craftsmanship.",
+    "backgroundImages": [
+      {
+        "src": "https://images.unsplash.com/photo-1616486029423-aaa4789e8c9a?auto=format&fit=crop&w=1920&q=80",
+        "alt": "Premium wooden furniture arranged in a modern living room"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1920&q=80",
+        "alt": "Wooden sofa and table set with natural light"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1631679706909-1844bbd07221?auto=format&fit=crop&w=1920&q=80",
+        "alt": "Skilled woodworker shaping furniture in manufacturing workshop"
+      }
+    ],
+    "primaryCta": {
+      "label": "Explore Our Products",
+      "href": "#products"
+    },
+    "secondaryCta": {
+      "label": "Get a Quote",
+      "href": "#contact"
+    }
+  },
+  "about": {
+    "vision": "To redefine comfort and style in every home and workspace.",
+    "mission": "To craft high-quality, sustainable furniture that blends functionality with timeless design.",
+    "coreValues": [
+      {
+        "title": "Quality Craftsmanship",
+        "description": "Precision-built products with stringent quality checks at every stage."
+      },
+      {
+        "title": "Sustainability & Eco-Friendly Practices",
+        "description": "Material sourcing and operations aligned with responsible environmental goals."
+      },
+      {
+        "title": "Customer-Centric Approach",
+        "description": "Transparent communication, tailored solutions, and dependable service."
+      },
+      {
+        "title": "Innovation in Design",
+        "description": "Functional, modern, and market-ready products driven by design intelligence."
+      }
+    ]
+  },
+  "kpis": [
+    {
+      "label": "Monthly Capacity",
+      "value": "1000+",
+      "suffix": "Units",
+      "description": "Production capability for furniture and packaging lines"
+    },
+    {
+      "label": "Annual Output",
+      "value": "15000+",
+      "suffix": "Units",
+      "description": "Combined yearly manufacturing output"
+    },
+    {
+      "label": "Wooden Pallets Packed",
+      "value": "15000+",
+      "suffix": "Per Year",
+      "description": "Export-grade pallet and crate handling volume"
+    }
+  ],
+  "products": {
+    "heading": "Our Products & Services",
+    "categories": [
+      {
+        "title": "Home Furniture",
+        "description": "Sofas, beds, dining sets, wardrobes, and living room ensembles."
+      },
+      {
+        "title": "Office Furniture",
+        "description": "Desks, ergonomic chairs, modular workstations, and storage systems."
+      },
+      {
+        "title": "Custom-Made Furniture",
+        "description": "Design-to-delivery furniture tailored to your technical specifications."
+      },
+      {
+        "title": "Wooden Pallet Boxes",
+        "description": "Export-grade, load-bearing pallet boxes for industrial and logistics use, including custom fabrication."
+      },
+      {
+        "title": "Export Packaging Solutions",
+        "description": "Compliant packaging for domestic and international shipping with wood treatment options for insect and termite protection."
+      },
+      {
+        "title": "Industrial Wooden Crates",
+        "description": "Heavy-duty crates engineered for sensitive, oversized, and high-value cargo with reinforced fabrication."
+      }
+    ],
+    "services": [
+      "Interior Design Consultation",
+      "Furniture Restoration & Maintenance",
+      "Bulk Order Manufacturing",
+      "End-to-End Delivery & Logistics Support",
+      "Wood Fabrication and Protective Treatment (Anti-Termite/Insect)"
+    ]
+  },
+  "manufacturing": {
+    "heading": "Our Manufacturing Capabilities",
+    "facility": "[Factory size, location, technology]",
+    "capacity": "1000+ Units Per Month",
+    "materials": "Solid Wood, Engineered Wood, Metal, Upholstery Fabrics",
+    "standards": "[ISO / Quality Certifications]",
+    "process": "Our end-to-end workflow is built for consistency and scale: material sourcing, precision manufacturing, project-specific fabrication, anti-termite and insect-protection treatment, and quality-assured delivery with export readiness."
+  },
+  "clients": {
+    "heading": "Trusted By Industry Leaders",
+    "markets": [
+      "Domestic (India)",
+      "United Kingdom (UK)",
+      "Czech Republic",
+      "European Countries",
+      "New Zealand"
+    ],
+    "sectors": [
+      "Hotels",
+      "Corporate Offices",
+      "Retail Chains",
+      "Real Estate Developers",
+      "Export Houses"
+    ],
+    "servedCompanies": [
+      {
+        "name": "Mahindra",
+        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxBh5lM1S2DiLtqfxyRQy2bhNt5uWG57s89Q&s",
+        "website": "https://www.mahindra.com"
+      },
+      {
+        "name": "L&T",
+        "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/a/a1/Larsen%26Toubro_logo.svg/1280px-Larsen%26Toubro_logo.svg.png",
+        "website": "https://www.larsentoubro.com"
+      },
+      {
+        "name": "Dabur India",
+        "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/6/65/Dabur_Logo.svg/1280px-Dabur_Logo.svg.png",
+        "website": "https://www.dabur.com"
+      },
+      {
+        "name": "Eicher",
+        "logo": "https://1000logos.net/wp-content/uploads/2021/01/Eicher-logo.png",
+        "website": "https://www.eichertrucksandbuses.com"
+      }
+    ],
+    "clientShowcase": [
+      {
+        "name": "[Client Name 1]",
+        "type": "Hospitality Infrastructure",
+        "project": "Turnkey furnishing and fit-out delivery"
+      },
+      {
+        "name": "[Client Name 2]",
+        "type": "Enterprise Workspace",
+        "project": "Multi-location office furniture deployment"
+      },
+      {
+        "name": "[Client Name 3]",
+        "type": "Export Logistics",
+        "project": "Palletized packaging for international shipments"
+      }
+    ],
+    "milestones": [
+      {
+        "year": "2007 - 2012",
+        "achievement": "Established operations and completed 250+ furniture projects across local markets."
+      },
+      {
+        "year": "2012 - 2017",
+        "achievement": "Scaled manufacturing capabilities and delivered 1200+ cumulative commercial orders."
+      },
+      {
+        "year": "2017 - 2022",
+        "achievement": "Expanded export packaging vertical and crossed 6000+ cumulative pallet/crate deployments."
+      },
+      {
+        "year": "2022 - 2026",
+        "achievement": "Reached 15000+ annual production-ready output with multi-country delivery support."
+      }
+    ]
+  },
+  "sustainability": {
+    "heading": "Our Commitment to a Greener Future",
+    "items": [
+      {
+        "title": "Responsibly Sourced Wood",
+        "description": "Certified and traceable timber procurement through accountable supply chains."
+      },
+      {
+        "title": "Waste Reduction & Recycling",
+        "description": "Zero-waste focused manufacturing with reuse and recycling protocols."
+      },
+      {
+        "title": "Eco-Friendly Practices",
+        "description": "Sustainable production standards integrated across every stage of operations."
+      }
+    ]
+  },
+  "contact": {
+    "heading": "Contact Information",
+    "social": [
+      { "platform": "LinkedIn", "url": "#" },
+      { "platform": "Instagram", "url": "#" },
+      { "platform": "Facebook", "url": "#" }
+    ],
+    "mapEmbedUrl": "about:blank"
+  },
+  "footer": {
+    "officialNote": "This website is intended for official and business purposes."
+  }
+}
